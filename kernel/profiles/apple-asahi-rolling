@@ -1,3 +1,5 @@
+# use gcc-15 for ubuntu 26.04 for higher bindgen version
+GCC_VER=15
 KERNEL_BRANCH=asahi
 KERNEL_GIT=https://github.com/AsahiLinux/linux.git
 KERNEL_DEFCONFIG="defconfig asahi.config"
