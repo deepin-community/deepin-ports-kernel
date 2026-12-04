@@ -1,7 +1,7 @@
 CC_ARCH=aarch64
 
-KERNEL_GIT=https://github.com/torvalds/linux.git
-KERNEL_BRANCH=v7.3
+KERNEL_GIT=https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git
+KERNEL_BRANCH=v7.3.6
 KERNEL_DEFCONFIG=cix_defconfig
 
 CIX_PATCHSET_GIT=https://github.com/cixtech/cix-linux-main.git
